@@ -10,7 +10,7 @@
     "test:unit": "tsc -p tsconfig.test.json && node --test .test-dist/frontend/tests/*.test.js"
   },
   "dependencies": {
-    "@cartridge/controller": "^0.10.7",
+    "@cartridge/controller": "^0.14.2",
     "@dojoengine/core": "^0.7.0",
     "@dojoengine/create-burner": "^0.7.0",
     "@dojoengine/torii-client": "^0.7.0",
